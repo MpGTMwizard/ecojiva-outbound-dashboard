@@ -1,0 +1,12 @@
+{
+  "title": "Client outbound",
+  "subtitle": "Campaigns refreshed every two days. Opens are not tracked or counted, on purpose.",
+  "platform": "instantly",
+  "goal_positive_pct": 2,
+  "groups": [
+    {"key": "client", "label": "Campaign by campaign", "match": "^Client ", "primary": true},
+    {"key": "recruiting", "label": "Recruiting", "match": "^Recruiting ", "drafts_as_waiting": true}
+  ],
+  "strip": ["^(Client|Recruiting) \\d+ ", " \\([A-Za-z]+\\)$"],
+  "plusvibe_workspace_id": ""
+}
