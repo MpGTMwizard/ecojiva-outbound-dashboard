@@ -2,7 +2,7 @@ name: Update dashboard
 
 on:
   schedule:
-    - cron: "0 13 */2 * *"   # every 2 days, 8am ET (13:00 UTC; 9am ET during daylight time)
+    - cron: "0 13 * * *"   # every day, 8am ET (13:00 UTC; 9am ET during daylight time)
   workflow_dispatch:
 
 permissions:

@@ -1,12 +1,19 @@
 {
-  "title": "Client outbound",
-  "subtitle": "Campaigns refreshed every two days. Opens are not tracked or counted, on purpose.",
-  "platform": "instantly",
+  "title": "Ecojiva outbound",
+  "subtitle": "Campaigns sent as SK, refreshed every morning. Opens are not tracked or counted, on purpose.",
+  "platform": "plusvibe",
   "goal_positive_pct": 2,
   "groups": [
-    {"key": "client", "label": "Campaign by campaign", "match": "^Client ", "primary": true},
-    {"key": "recruiting", "label": "Recruiting", "match": "^Recruiting ", "drafts_as_waiting": true}
+    {
+      "key": "ecojiva",
+      "label": "Campaign by campaign",
+      "match": "Ecojiva",
+      "primary": true
+    }
   ],
-  "strip": ["^(Client|Recruiting) \\d+ ", " \\([A-Za-z]+\\)$"],
-  "plusvibe_workspace_id": ""
+  "strip": [
+    "^#\\d+ -> Ecojiva - ",
+    "\\s*-\\s*\\d{2}/\\d{2}/\\d{4}.*$"
+  ],
+  "plusvibe_workspace_id": "6966da135cc8e24f02d27c84"
 }
