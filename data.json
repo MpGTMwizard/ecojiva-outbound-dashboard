@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:08:06Z",
+ "updated": "2026-12-02T11:28:15Z",
  "config": {
   "title": "Ecojiva outbound",
   "subtitle": "Campaigns sent as SK, refreshed every morning. Opens are not tracked or counted, on purpose.",
@@ -14,12 +14,12 @@
   ]
  },
  "total": {
-  "leads": 9950,
-  "reached": 5026,
-  "emails_sent": 12223,
+  "leads": 10241,
+  "reached": 6337,
+  "emails_sent": 13535,
   "replies": 41,
   "positive": 3,
-  "bounced": 112,
+  "bounced": 122,
   "unsubscribed": 0
  },
  "campaigns": [
@@ -88,7 +88,7 @@
    "status": "live",
    "leads": 2527,
    "reached": 2525,
-   "emails_sent": 7215,
+   "emails_sent": 7216,
    "replies": 27,
    "positive": 1,
    "not_interested": 0,
@@ -116,13 +116,13 @@
   {
    "name": "Holiday",
    "status": "live",
-   "leads": 5028,
-   "reached": 397,
-   "emails_sent": 397,
+   "leads": 5319,
+   "reached": 1708,
+   "emails_sent": 1708,
    "replies": 3,
    "positive": 0,
    "not_interested": 0,
-   "bounced": 3,
+   "bounced": 13,
    "unsubscribed": 0,
    "ab": [],
    "group": "ecojiva",
