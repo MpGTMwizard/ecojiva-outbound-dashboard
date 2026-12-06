@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:02:10Z",
+ "updated": "2026-12-06T21:00:24Z",
  "config": {
   "title": "Ecojiva outbound",
   "subtitle": "Campaigns sent as SK, refreshed every morning. Opens are not tracked or counted, on purpose.",
@@ -17,7 +17,7 @@
   "leads": 10241,
   "reached": 9296,
   "emails_sent": 16495,
-  "replies": 44,
+  "replies": 45,
   "positive": 3,
   "bounced": 148,
   "unsubscribed": 0
@@ -119,7 +119,7 @@
    "leads": 5319,
    "reached": 4665,
    "emails_sent": 4665,
-   "replies": 6,
+   "replies": 7,
    "positive": 0,
    "not_interested": 0,
    "bounced": 39,
