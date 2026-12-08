@@ -62,11 +62,11 @@
  {
   "date": "2026-12-08",
   "leads": 10241,
-  "reached": 9809,
-  "emails_sent": 17009,
+  "reached": 9947,
+  "emails_sent": 17148,
   "replies": 45,
   "positive": 3,
-  "bounced": 151,
+  "bounced": 152,
   "unsubscribed": 0
  }
 ]
