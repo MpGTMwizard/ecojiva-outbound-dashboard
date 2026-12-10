@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:51:13Z",
+ "updated": "2026-12-10T03:50:31Z",
  "config": {
   "title": "Ecojiva outbound",
   "subtitle": "Campaigns sent as SK, refreshed every morning. Opens are not tracked or counted, on purpose.",
@@ -14,9 +14,9 @@
   ]
  },
  "total": {
-  "leads": 10241,
-  "reached": 9947,
-  "emails_sent": 17148,
+  "leads": 10155,
+  "reached": 9949,
+  "emails_sent": 17151,
   "replies": 45,
   "positive": 3,
   "bounced": 152,
@@ -88,7 +88,7 @@
    "status": "live",
    "leads": 2527,
    "reached": 2527,
-   "emails_sent": 7221,
+   "emails_sent": 7222,
    "replies": 27,
    "positive": 1,
    "not_interested": 0,
@@ -101,7 +101,7 @@
   {
    "name": "Thanksgiving",
    "status": "paused",
-   "leads": 1036,
+   "leads": 745,
    "reached": 745,
    "emails_sent": 745,
    "replies": 1,
@@ -117,8 +117,8 @@
    "name": "Holiday",
    "status": "live",
    "leads": 5319,
-   "reached": 5316,
-   "emails_sent": 5316,
+   "reached": 5318,
+   "emails_sent": 5318,
    "replies": 7,
    "positive": 0,
    "not_interested": 0,
@@ -127,6 +127,21 @@
    "ab": [],
    "group": "ecojiva",
    "order": 7
+  },
+  {
+   "name": "NY Produce Show",
+   "status": "paused",
+   "leads": 205,
+   "reached": 0,
+   "emails_sent": 0,
+   "replies": 0,
+   "positive": 0,
+   "not_interested": 0,
+   "bounced": 0,
+   "unsubscribed": 0,
+   "ab": [],
+   "group": "ecojiva",
+   "order": 8
   }
  ]
 }
