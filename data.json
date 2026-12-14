@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:02:55Z",
+ "updated": "2026-12-14T14:27:16Z",
  "config": {
   "title": "Ecojiva outbound",
   "subtitle": "Campaigns sent as SK, refreshed every morning. Opens are not tracked or counted, on purpose.",
@@ -15,8 +15,8 @@
  },
  "total": {
   "leads": 10155,
-  "reached": 10120,
-  "emails_sent": 17366,
+  "reached": 10135,
+  "emails_sent": 17388,
   "replies": 45,
   "positive": 3,
   "bounced": 157,
@@ -85,10 +85,10 @@
   },
   {
    "name": "Manufacturing broader",
-   "status": "live",
+   "status": "finished",
    "leads": 2527,
    "reached": 2527,
-   "emails_sent": 7223,
+   "emails_sent": 7224,
    "replies": 27,
    "positive": 1,
    "not_interested": 0,
@@ -132,8 +132,8 @@
    "name": "NY Produce Show",
    "status": "live",
    "leads": 205,
-   "reached": 170,
-   "emails_sent": 213,
+   "reached": 185,
+   "emails_sent": 234,
    "replies": 0,
    "positive": 0,
    "not_interested": 0,
@@ -143,5 +143,50 @@
    "group": "ecojiva",
    "order": 8
   }
- ]
+ ],
+ "linkedin": {
+  "label": "LinkedIn recruiting (from SK's profile)",
+  "campaigns": [
+   {
+    "name": "Rep recruiting - MA RI CT - wave 1",
+    "status": "live",
+    "people": 101,
+    "invites": 97,
+    "accepted": 16,
+    "messaged": 16,
+    "replies": 6,
+    "interested": 6,
+    "started": "2026-11-30T13:34:16.531273Z"
+   },
+   {
+    "name": "Inside sales - Michigan - Detroit",
+    "status": "live",
+    "people": 118,
+    "invites": 51,
+    "accepted": 10,
+    "messaged": 10,
+    "replies": 6,
+    "interested": 4,
+    "started": "2026-12-09T15:21:26.388357Z"
+   },
+   {
+    "name": "Rep recruiting - MA RI CT - wave 2",
+    "status": "draft",
+    "people": null,
+    "invites": 0,
+    "accepted": 0,
+    "messaged": 0,
+    "replies": 0,
+    "interested": 0,
+    "started": null
+   }
+  ],
+  "total": {
+   "invites": 148,
+   "accepted": 26,
+   "messaged": 26,
+   "replies": 12,
+   "interested": 10
+  }
+ }
 }
