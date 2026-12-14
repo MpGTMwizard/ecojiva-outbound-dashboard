@@ -15,5 +15,10 @@
     "^#\\d+ -> Ecojiva - ",
     "\\s*-\\s*\\d{2}/\\d{2}/\\d{4}.*$"
   ],
-  "plusvibe_workspace_id": "6966da135cc8e24f02d27c84"
+  "plusvibe_workspace_id": "6966da135cc8e24f02d27c84",
+  "linkedin": {
+    "label": "LinkedIn recruiting (from SK's profile)",
+    "skip": "^Test$",
+    "since": "2026-11-01T00:00:00Z"
+  }
 }

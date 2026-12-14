@@ -140,6 +140,14 @@ footer{text-align:center;font-size:13px;color:var(--muted);font-weight:700}
 
   <div id="groups" style="display:flex;flex-direction:column;gap:20px"></div>
 
+  <section class="card" id="li-card" hidden>
+    <span class="tag t-lilac" id="li-label">LinkedIn</span>
+    <p class="note">Separate from the email numbers above. Each ring shows how much of the list has had a connection request.</p>
+    <div class="bubbles" id="li-bubbles"></div>
+    <div class="camps" id="li-camps"></div>
+    <div id="li-wait"></div>
+  </section>
+
   <footer id="footer"></footer>
 </div>
 
@@ -248,6 +256,28 @@ async function load() {
         ${live.length ? `<div class="camps">${live.map(campCard).join("")}</div>` : ""}
         ${wait.length ? `<p class="note">Built and waiting to launch:</p><div class="wait">${wait.map(c => `<span>${c.name}</span>`).join("")}</div>` : ""}</section>`;
     }).join("");
+    if (d.linkedin && d.linkedin.campaigns.length) {
+      const L = d.linkedin, lt = L.total;
+      document.getElementById("li-card").hidden = false;
+      document.getElementById("li-label").textContent = L.label;
+      document.getElementById("li-bubbles").innerHTML = `
+        <div class="bubble b-sky"><b>${fmt(lt.invites)}</b><span>connection requests</span></div>
+        <div class="bubble b-lilac"><b>${lt.accepted}</b><span>accepted (${pct(rate(lt.accepted, lt.invites), 0)})</span></div>
+        <div class="bubble b-sun"><b>${lt.replies}</b><span>replies</span></div>
+        <div class="bubble b-pink"><b>${lt.interested}</b><span>interested</span></div>`;
+      const on = L.campaigns.filter(c => c.status !== "draft"), wait = L.campaigns.filter(c => c.status === "draft");
+      document.getElementById("li-camps").innerHTML = on.map(c => {
+        const f = c.people ? c.invites / c.people : 0;
+        const color = c.status === "live" ? "--sky" : c.status === "finished" ? "--mint" : "--sun";
+        return `<div class="camp">${ring(f, color, Math.round(100 * f) + "%", "")}
+          <div class="info"><span class="nm">${c.name}</span>
+            <small>${fmt(c.invites)} of ${fmt(c.people || c.invites)} invited · ${c.accepted} accepted</small>
+            <div class="chips"><span class="chip ${c.status}">${c.status}</span>
+              <span class="chip">${c.replies} ${c.replies === 1 ? "reply" : "replies"}</span>
+              <span class="chip pos">${c.interested} interested</span></div></div></div>`;
+      }).join("");
+      document.getElementById("li-wait").innerHTML = wait.length ? `<p class="note">Built and waiting to launch:</p><div class="wait">${wait.map(c => `<span>${c.name}</span>`).join("")}</div>` : "";
+    }
     trend(hist);
     animate();
   } catch (e) {

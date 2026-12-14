@@ -23,6 +23,7 @@ jobs:
       - name: Pull numbers from the sending platform
         env:
           PLATFORM_KEY: ${{ secrets.PLATFORM_KEY }}
+          HEYREACH_KEY: ${{ secrets.HEYREACH_KEY }}
         run: python fetch.py
       - name: Commit new numbers
         run: |

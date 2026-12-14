@@ -2,6 +2,7 @@
 
 Totals only: no lead names, emails, companies or opens ever leave this script.
 The platform key comes from the PLATFORM_KEY environment variable (a GitHub Actions secret).
+Optional LinkedIn section: set "linkedin" in config.json and the HEYREACH_KEY secret.
 """
 import importlib, json, os, re
 from datetime import datetime, timezone
@@ -30,7 +31,14 @@ def main():
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     page_cfg = {k: cfg[k] for k in ("title", "subtitle", "goal_positive_pct")}
     page_cfg["groups"] = [{k: g.get(k) for k in ("key", "label", "primary", "drafts_as_waiting")} for g in cfg["groups"]]
-    json.dump({"updated": now, "config": page_cfg, "total": total, "campaigns": rows},
+    out = {"updated": now, "config": page_cfg, "total": total, "campaigns": rows}
+    li_cfg = cfg.get("linkedin")
+    if li_cfg and os.environ.get("HEYREACH_KEY"):
+        from providers import heyreach
+        li = heyreach.fetch(os.environ["HEYREACH_KEY"], li_cfg)
+        out["linkedin"] = {"label": li_cfg.get("label", "LinkedIn"), "campaigns": li,
+                           "total": {k: sum(r[k] for r in li) for k in ("invites", "accepted", "messaged", "replies", "interested")}}
+    json.dump(out,
               open(os.path.join(HERE, "data.json"), "w"), indent=1)
     hp = os.path.join(HERE, "history.json")
     hist = json.load(open(hp)) if os.path.exists(hp) else []
