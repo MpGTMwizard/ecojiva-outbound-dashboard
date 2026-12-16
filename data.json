@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:26:28Z",
+ "updated": "2026-12-16T06:13:00Z",
  "config": {
   "title": "Ecojiva outbound",
   "subtitle": "Campaigns sent as SK, refreshed every morning. Opens are not tracked or counted, on purpose.",
@@ -15,8 +15,8 @@
  },
  "total": {
   "leads": 10155,
-  "reached": 10150,
-  "emails_sent": 17473,
+  "reached": 10155,
+  "emails_sent": 17534,
   "replies": 45,
   "positive": 3,
   "bounced": 157,
@@ -132,8 +132,8 @@
    "name": "NY Produce Show",
    "status": "live",
    "leads": 205,
-   "reached": 200,
-   "emails_sent": 319,
+   "reached": 205,
+   "emails_sent": 380,
    "replies": 0,
    "positive": 0,
    "not_interested": 0,
@@ -162,9 +162,9 @@
     "name": "Inside sales - Michigan - Detroit",
     "status": "live",
     "people": 118,
-    "invites": 76,
-    "accepted": 11,
-    "messaged": 11,
+    "invites": 101,
+    "accepted": 15,
+    "messaged": 15,
     "replies": 7,
     "interested": 5,
     "started": "2026-12-09T15:21:26.388357Z"
@@ -182,9 +182,9 @@
    }
   ],
   "total": {
-   "invites": 173,
-   "accepted": 27,
-   "messaged": 27,
+   "invites": 198,
+   "accepted": 31,
+   "messaged": 31,
    "replies": 13,
    "interested": 11
   }
