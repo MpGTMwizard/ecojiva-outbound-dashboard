@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:09:16Z",
+ "updated": "2026-12-18T17:56:18Z",
  "config": {
   "title": "Ecojiva outbound",
   "subtitle": "Campaigns sent as SK, refreshed every morning. Opens are not tracked or counted, on purpose.",
@@ -16,7 +16,7 @@
  "total": {
   "leads": 10155,
   "reached": 10155,
-  "emails_sent": 17620,
+  "emails_sent": 17673,
   "replies": 45,
   "positive": 3,
   "bounced": 157,
@@ -133,7 +133,7 @@
    "status": "live",
    "leads": 205,
    "reached": 205,
-   "emails_sent": 466,
+   "emails_sent": 519,
    "replies": 0,
    "positive": 0,
    "not_interested": 0,
@@ -163,8 +163,8 @@
     "status": "live",
     "people": 118,
     "invites": 115,
-    "accepted": 18,
-    "messaged": 18,
+    "accepted": 19,
+    "messaged": 19,
     "replies": 11,
     "interested": 7,
     "started": "2026-12-09T15:21:26.388357Z"
@@ -183,8 +183,8 @@
   ],
   "total": {
    "invites": 212,
-   "accepted": 35,
-   "messaged": 35,
+   "accepted": 36,
+   "messaged": 36,
    "replies": 17,
    "interested": 13
   }
