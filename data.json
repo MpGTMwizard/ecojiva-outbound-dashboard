@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:56:18Z",
+ "updated": "2026-12-19T17:24:50Z",
  "config": {
   "title": "Ecojiva outbound",
   "subtitle": "Campaigns sent as SK, refreshed every morning. Opens are not tracked or counted, on purpose.",
@@ -165,7 +165,7 @@
     "invites": 115,
     "accepted": 19,
     "messaged": 19,
-    "replies": 11,
+    "replies": 12,
     "interested": 7,
     "started": "2026-12-09T15:21:26.388357Z"
    },
@@ -185,7 +185,7 @@
    "invites": 212,
    "accepted": 36,
    "messaged": 36,
-   "replies": 17,
+   "replies": 18,
    "interested": 13
   }
  }
