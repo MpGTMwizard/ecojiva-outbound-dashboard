@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:24:50Z",
+ "updated": "2026-12-20T17:34:06Z",
  "config": {
   "title": "Ecojiva outbound",
   "subtitle": "Campaigns sent as SK, refreshed every morning. Opens are not tracked or counted, on purpose.",
@@ -149,7 +149,7 @@
   "campaigns": [
    {
     "name": "Rep recruiting - MA RI CT - wave 1",
-    "status": "live",
+    "status": "finished",
     "people": 101,
     "invites": 97,
     "accepted": 17,
