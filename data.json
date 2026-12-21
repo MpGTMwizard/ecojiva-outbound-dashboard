@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:34:06Z",
+ "updated": "2026-12-21T21:22:50Z",
  "config": {
   "title": "Ecojiva outbound",
   "subtitle": "Campaigns sent as SK, refreshed every morning. Opens are not tracked or counted, on purpose.",
@@ -14,12 +14,12 @@
   ]
  },
  "total": {
-  "leads": 10155,
-  "reached": 10155,
-  "emails_sent": 17673,
+  "leads": 11125,
+  "reached": 10785,
+  "emails_sent": 18334,
   "replies": 45,
   "positive": 3,
-  "bounced": 157,
+  "bounced": 167,
   "unsubscribed": 0
  },
  "campaigns": [
@@ -115,14 +115,14 @@
   },
   {
    "name": "Holiday",
-   "status": "finished",
-   "leads": 5319,
-   "reached": 5319,
-   "emails_sent": 5319,
+   "status": "live",
+   "leads": 6289,
+   "reached": 5949,
+   "emails_sent": 5949,
    "replies": 7,
    "positive": 0,
    "not_interested": 0,
-   "bounced": 43,
+   "bounced": 53,
    "unsubscribed": 0,
    "ab": [],
    "group": "ecojiva",
@@ -133,7 +133,7 @@
    "status": "live",
    "leads": 205,
    "reached": 205,
-   "emails_sent": 519,
+   "emails_sent": 550,
    "replies": 0,
    "positive": 0,
    "not_interested": 0,
@@ -163,9 +163,9 @@
     "status": "live",
     "people": 118,
     "invites": 115,
-    "accepted": 19,
-    "messaged": 19,
-    "replies": 12,
+    "accepted": 20,
+    "messaged": 20,
+    "replies": 13,
     "interested": 7,
     "started": "2026-12-09T15:21:26.388357Z"
    },
@@ -183,9 +183,9 @@
   ],
   "total": {
    "invites": 212,
-   "accepted": 36,
-   "messaged": 36,
-   "replies": 18,
+   "accepted": 37,
+   "messaged": 37,
+   "replies": 19,
    "interested": 13
   }
  }
