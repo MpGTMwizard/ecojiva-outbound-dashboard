@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:45:35Z",
+ "updated": "2026-12-23T19:24:17Z",
  "config": {
   "title": "Ecojiva outbound",
   "subtitle": "Campaigns sent as SK, refreshed every morning. Opens are not tracked or counted, on purpose.",
@@ -15,11 +15,11 @@
  },
  "total": {
   "leads": 11125,
-  "reached": 11075,
-  "emails_sent": 18647,
+  "reached": 11124,
+  "emails_sent": 18708,
   "replies": 45,
   "positive": 3,
-  "bounced": 176,
+  "bounced": 178,
   "unsubscribed": 0
  },
  "campaigns": [
@@ -115,14 +115,14 @@
   },
   {
    "name": "Holiday",
-   "status": "live",
+   "status": "paused",
    "leads": 6289,
-   "reached": 6239,
-   "emails_sent": 6239,
+   "reached": 6288,
+   "emails_sent": 6288,
    "replies": 7,
    "positive": 0,
    "not_interested": 0,
-   "bounced": 62,
+   "bounced": 64,
    "unsubscribed": 0,
    "ab": [],
    "group": "ecojiva",
@@ -130,10 +130,10 @@
   },
   {
    "name": "NY Produce Show",
-   "status": "live",
+   "status": "paused",
    "leads": 205,
    "reached": 205,
-   "emails_sent": 573,
+   "emails_sent": 585,
    "replies": 0,
    "positive": 0,
    "not_interested": 0,
@@ -152,15 +152,15 @@
     "status": "finished",
     "people": 101,
     "invites": 97,
-    "accepted": 17,
-    "messaged": 17,
+    "accepted": 18,
+    "messaged": 18,
     "replies": 6,
     "interested": 6,
     "started": "2026-11-30T13:34:16.531273Z"
    },
    {
     "name": "Inside sales - Michigan - Detroit",
-    "status": "live",
+    "status": "paused",
     "people": 118,
     "invites": 115,
     "accepted": 21,
@@ -168,6 +168,17 @@
     "replies": 13,
     "interested": 7,
     "started": "2026-12-09T15:21:26.388357Z"
+   },
+   {
+    "name": "Rep recruiting - New York - wave 1",
+    "status": "live",
+    "people": 147,
+    "invites": 0,
+    "accepted": 0,
+    "messaged": 0,
+    "replies": 0,
+    "interested": 0,
+    "started": "2026-12-23T16:57:47.393053Z"
    },
    {
     "name": "Rep recruiting - MA RI CT - wave 2",
@@ -183,8 +194,8 @@
   ],
   "total": {
    "invites": 212,
-   "accepted": 38,
-   "messaged": 38,
+   "accepted": 39,
+   "messaged": 39,
    "replies": 19,
    "interested": 13
   }
