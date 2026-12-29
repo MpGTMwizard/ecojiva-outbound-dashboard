@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:07:05Z",
+ "updated": "2026-12-29T20:33:24Z",
  "config": {
   "title": "Ecojiva outbound",
   "subtitle": "Campaigns sent as SK, refreshed every morning. Opens are not tracked or counted, on purpose.",
@@ -173,7 +173,7 @@
     "name": "Rep recruiting - New York - wave 1",
     "status": "live",
     "people": 147,
-    "invites": 28,
+    "invites": 53,
     "accepted": 2,
     "messaged": 2,
     "replies": 1,
@@ -193,7 +193,7 @@
    }
   ],
   "total": {
-   "invites": 240,
+   "invites": 265,
    "accepted": 42,
    "messaged": 42,
    "replies": 21,
